@@ -1,0 +1,7 @@
+group,threshold_for_recall_0.80,n_positives
+American Indian/Alaskan Native,0.514726,421
+Asian,0.297744,205
+Black,0.431467,1321
+Hispanic,0.34415,1100
+Other,0.462867,662
+White,0.521225,16737

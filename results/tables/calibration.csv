@@ -1,0 +1,4 @@
+variant,brier,ece,mean_predicted_risk,observed_prevalence
+raw,0.169637,0.264868,0.355222,0.090354
+platt,0.068683,0.001749,0.090445,0.090354
+isotonic,0.068775,0.002036,0.090383,0.090354

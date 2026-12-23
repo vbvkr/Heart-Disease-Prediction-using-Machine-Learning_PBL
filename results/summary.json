@@ -1,0 +1,101 @@
+{
+  "random_state": 42,
+  "quick": false,
+  "n_total": 301717,
+  "n_tune": 75429,
+  "n_eval": 226288,
+  "prevalence": 0.0903528803481408,
+  "duplicates_removed": 18078,
+  "selected_imbalance_strategy": "class_weight",
+  "best_model": "CatBoost",
+  "top3_base_learners": [
+    "CatBoost",
+    "LightGBM",
+    "XGBoost"
+  ],
+  "operating_threshold": 0.7141655654714498,
+  "calibration": [
+    {
+      "variant": "raw",
+      "brier": 0.16963743104310194,
+      "ece": 0.2648677587168898,
+      "mean_predicted_risk": 0.3552216440311796,
+      "observed_prevalence": 0.09035388531428976
+    },
+    {
+      "variant": "platt",
+      "brier": 0.06868312380147314,
+      "ece": 0.0017488024204136887,
+      "mean_predicted_risk": 0.09044495466789564,
+      "observed_prevalence": 0.09035388531428976
+    },
+    {
+      "variant": "isotonic",
+      "brier": 0.06877493771137932,
+      "ece": 0.002035857598316447,
+      "mean_predicted_risk": 0.09038323862455049,
+      "observed_prevalence": 0.09035388531428976
+    }
+  ],
+  "shap_model": "CatBoost",
+  "top5_features": [
+    "AgeCategory",
+    "GenHealth",
+    "Sex",
+    "Smoking",
+    "Diabetic"
+  ],
+  "fairness": {
+    "Race": {
+      "attribute": "Race",
+      "overall_FNR": 0.4817568228504353,
+      "worst_group": "Asian",
+      "worst_FNR": 0.7024390243902439,
+      "best_group": "White",
+      "best_FNR": 0.462030232419191,
+      "absolute_gap": 0.24040879197105286,
+      "ratio": 1.5203313010758452,
+      "flagged_groups": [
+        "Asian",
+        "Hispanic",
+        "Black"
+      ]
+    },
+    "AgeCategory": {
+      "attribute": "AgeCategory",
+      "overall_FNR": 0.4817568228504353,
+      "worst_group": "25-29",
+      "worst_FNR": 0.9603960396039604,
+      "best_group": "80 or older",
+      "best_FNR": 0.28798411122144985,
+      "absolute_gap": 0.6724119283825105,
+      "ratio": 3.3348924547627177,
+      "flagged_groups": [
+        "25-29",
+        "18-24",
+        "30-34",
+        "35-39",
+        "40-44",
+        "45-49",
+        "50-54",
+        "55-59",
+        "60-64",
+        "65-69"
+      ]
+    },
+    "Sex": {
+      "attribute": "Sex",
+      "overall_FNR": 0.4817568228504353,
+      "worst_group": "Female",
+      "worst_FNR": 0.6001908396946565,
+      "best_group": "Male",
+      "best_FNR": 0.39943624606201295,
+      "absolute_gap": 0.20075459363264353,
+      "ratio": 1.5025948336232764,
+      "flagged_groups": [
+        "Female"
+      ]
+    }
+  },
+  "runtime_minutes": 18.53
+}
