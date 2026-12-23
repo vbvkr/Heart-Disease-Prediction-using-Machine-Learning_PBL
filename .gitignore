@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model files
+*.pkl
+*.joblib
+
+# Dataset: only the raw data.csv is tracked
+dataset/data_processed.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# VS Code settings
+.vscode/
+
+# Environment variables
+.env
+# Large intermediate artefacts from scripts/run_pipeline.py.
+# The figures and CSV tables under results/ ARE tracked on purpose: they are the
+# reported results, and a reviewer should be able to see them without rerunning
+# a 30-minute pipeline.
+results/oof_predictions.npz
+results/models/
+dataset/data_processed_dedup.csv

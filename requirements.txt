@@ -1,0 +1,40 @@
+# Heart Disease Risk Prediction -- pinned environment
+#
+# Versions are pinned exactly (==) rather than floored (>=) because several
+# reported numbers are version-sensitive: LightGBM and XGBoost change their
+# default histogram binning between minor releases, scikit-learn changed the
+# `average_precision_score` tie handling in 1.4, and SHAP's TreeExplainer output
+# shape differs between 0.4x and 0.5x.  A reproducible results table needs an
+# exactly reproducible environment.
+#
+# Verified with Python 3.13.  Install with:
+#     python -m pip install -r requirements.txt
+
+# --- core scientific stack -------------------------------------------------
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.16.2            # McNemar / paired t / Wilcoxon tests, Wilson intervals
+joblib==1.5.2            # model persistence
+
+# --- modelling -------------------------------------------------------------
+scikit-learn==1.7.2      # pipelines, CV, LR/RF/MLP, stacking + voting, isotonic
+xgboost==3.4.1
+lightgbm==4.7.0
+catboost==1.2.10
+imbalanced-learn==0.14.2 # SMOTE / ADASYN inside CV-safe pipelines
+
+# --- hyper-parameter optimisation ------------------------------------------
+optuna==4.9.0            # TPE search on the disjoint tuning partition
+
+# --- explainability --------------------------------------------------------
+shap==0.52.0             # TreeSHAP summary and dependence plots
+
+# --- visualisation ---------------------------------------------------------
+matplotlib==3.10.3
+seaborn==0.13.2
+
+# --- notebooks -------------------------------------------------------------
+ipykernel==7.3.0
+nbformat==5.11.1
+nbconvert==7.17.1
+jupyter==1.1.1
